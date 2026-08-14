@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #F7F8FA;
+  color: #1D2939;
+}
+
+/* Signature touch: a thin animated line at the top of the app while data loads */
+@keyframes flow-progress {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.flow-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #4F46E5, transparent);
+  animation: flow-progress 1.2s ease-in-out infinite;
+  z-index: 50;
+}
